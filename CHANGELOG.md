@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.2](https://github.com/growthbook/growthbook-python/compare/v4.1.1...v4.1.2) (2026-12-07)
+
+
+### Documentation
+
+* correct the synchronous feature cache default ([#175](https://github.com/growthbook/growthbook-python/issues/175)) ([2545d3d](https://github.com/growthbook/growthbook-python/commit/2545d3d90e54b43c18c58d6ade8c2e3c91dcc3e1))
+
 ## [4.1.1](https://github.com/growthbook/growthbook-python/compare/v4.1.0...v4.1.1) (2026-12-03)
 
 
